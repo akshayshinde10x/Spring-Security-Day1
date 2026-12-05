@@ -1,10 +1,10 @@
-package com.example.SpringSecurity;
+package com.example.Spring_Security_Day1;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SpringSecurityApplicationTests {
+class SpringSecurityDay1ApplicationTests {
 
 	@Test
 	void contextLoads() {

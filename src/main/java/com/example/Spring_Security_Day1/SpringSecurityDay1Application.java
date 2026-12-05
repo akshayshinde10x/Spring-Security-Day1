@@ -1,13 +1,13 @@
-package com.example.SpringSecurity;
+package com.example.Spring_Security_Day1;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringSecurityApplication {
+public class SpringSecurityDay1Application {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SpringSecurityApplication.class, args);
+		SpringApplication.run(SpringSecurityDay1Application.class, args);
 	}
 
 }
